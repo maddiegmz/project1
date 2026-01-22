@@ -236,3 +236,4 @@ pip-delete-this-directory.txt
 .cache/
 *.manifest
 *.spec
+.virtual_documents/
